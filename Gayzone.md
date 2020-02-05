@@ -1,0 +1,1 @@
+Só gay aqui por favor
