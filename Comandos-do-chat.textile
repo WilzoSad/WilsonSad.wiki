@@ -4,3 +4,4 @@
 * !mira  
 * !facecam 
 * !toxico
+* !ayaya
