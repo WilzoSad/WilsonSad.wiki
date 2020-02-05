@@ -1,1 +1,1 @@
-bq. bq. !tutorial !setup !rank !mira !facecam !toxico
+* !tutorial * !setup * !rank * !mira * !facecam * !toxico
