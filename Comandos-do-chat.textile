@@ -1,1 +1,6 @@
-* !tutorial * !setup * !rank * !mira * !facecam * !toxico
+* !tutorial 
+* !setup 
+* !rank  
+* !mira  
+* !facecam 
+* !toxico
