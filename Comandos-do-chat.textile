@@ -7,3 +7,5 @@
 * !ayaya
 * !sense
 * !social
+* !sad
+* !pls
