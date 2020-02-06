@@ -6,3 +6,4 @@
 * !toxico
 * !ayaya
 * !sense
+* !social
