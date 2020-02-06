@@ -9,3 +9,4 @@
 * !social
 * !sad
 * !pls
+* !mosh
