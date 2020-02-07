@@ -10,3 +10,5 @@
 * !sad
 * !pls
 * !mosh
+* !prime
+* !tiltado
